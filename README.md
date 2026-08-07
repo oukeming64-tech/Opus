@@ -11,10 +11,16 @@
 
 ## 下载
 
-前往 **[Releases](../../releases)** 页面：
+当前版本：**v1.1.1**。前往 **[Releases](https://github.com/oukeming64-tech/Opus/releases/latest)** 页面下载：
 
-- **Windows**：下载 `Jealousy-1.0-win.zip`，解压后运行 `Jealousy.exe`
-- **Mac**：下载 `Jealousy-1.0-mac.zip`，解压后**右键点击 Jealousy.app → 打开**（首次需要这样绕过未签名提示）
+- **Windows**：下载 `Jealousy-1.1.1-win.zip`，解压后运行 `Jealousy.exe`
+- **macOS**：下载 `Jealousy-1.1.1-mac.zip`，解压后运行 `Jealousy.app`
+
+> macOS 版本目前没有 Apple Developer 签名与公证。首次运行时，请右键点击 `Jealousy.app`，选择“打开”，再确认运行。
+
+## 内容提示
+
+游戏涉及死亡、自杀、溺亡、心理压力及惊悚画面，请根据自身情况决定是否游玩。
 
 ## 演职员表
 
@@ -22,5 +28,7 @@
 - 总工程师：Claude Code
 - 美工：Codex
 - 音效工程师：SUNO
+
+本仓库用于发布可游玩的游戏成品，不代表项目采用开源许可。
 
 *本游戏剧情纯属虚构，与一切现实组织、机构均无任何关系。如有雷同，不胜荣幸。*
