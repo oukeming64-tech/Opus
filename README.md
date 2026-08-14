@@ -73,7 +73,7 @@ The macOS build is unsigned and not notarized. First launch: right-click `Jealou
 
 **Content warning:** death, suicide, drowning, psychological pressure, horror imagery.
 
-**Credits:** Editor Yu Wen · Lead engineer Claude Code · Art Codex · Sound SUNO
+**Credits:** Editor-in-chief Yu Wen · Lead engineer Claude Code · Art Codex · Sound SUNO
 
 This repository distributes the playable build. It does not include source code and does not imply an open-source license.
 
